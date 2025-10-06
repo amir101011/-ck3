@@ -1,0 +1,24 @@
+﻿l_english:
+ SELECT_CHARACTER_ON_MAP:0 ".ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧا ﻪﺸﻘﻧ ﯼﻭﺭ اﺭ ﺖﯿﺼﺨﺷ ﮏﯾ"
+ PICK_ANY_CHARACTER:2 "! ﺪﯿﻨﮐ ﯼﺯﺎﺑ [GameSetup.GetSelectedBookmark.GetDate.GetYear] ﺭﺩ ﺩﻮﺧ ﻩاﻮﺨﻟﺩ ﻢﮐﺎﺣ ﻥاﻮﻨﻋ ﻪﺑ"
+ BOOKMARK_DISABLED:0 "ﺖﺳا ﻝﺎﻌﻓﺮﯿﻏ ﮎﺭﺎﻤﮐﻮﺑ ﻦﯾا"
+ BOOKMARK_NOT_PICKED_CHARACTER:0 ".ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧا اﺭ ﻥﺁ ﻪﻧاﺩاﺯﺁ" ﺮﺘﮐاﺭﺎﮐ ﺮﻫ ﺏﺎﺨﺘﻧا "ﯼﻭﺭ ﺮﺑ ﮏﯿﻠﮐ ﺎﺑ ﺎﯾ ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧا ﮎﺭﺎﻤﮐﻮﺑ ﺭﺩ اﺭ ﺮﺘﮐاﺭﺎﮐ ﮏﯾ ﯼﺯﺎﺑ ﻉﻭﺮﺷ ﺯا ﻞﺒﻗ"
+ SINGLEPLAYER:0 "ﻩﺮﻔﻧ ﮏﺗ ﺶﺨﺑ"
+
+ #single line
+ GAMESETUP_TUTORIAL_PROMPT_HEADER:1 "ﺪﯾﺪﻣا ﺵﻮﺧ Crusader Kings III  ﻪﺑ"
+ # 50 is good
+ GAMESETUP_TUTORIAL_PROMPT_INTRO:0 "ﻩﺭﺎﺑﺭﺩ ﻖﯿﻤﻋ ﯼﮋﺗاﺮﺘﺳا ﯼﺯﺎﺑ ﮏﯾ Crusader Kings III\n! ﺖﺳﺎﻫ ﻪﺴﯿﺳﺩ ﻭ ﺎﻫ ﻥاﺪﻧﺎﺧ"
+ GAMESETUP_TUTORIAL_PROMPT_RECOMMEND:0 "، ﺪﯿﺘﺴﻫ ﺩﺭاﻭ ﻩﺯﺎﺗ Crusader Kings ﯼﺎﯿﻧﺩﺭﺩ ﺮﮔا\n.ﺪﯿﻨﮐ ﯼﺯﺎﺑ اﺭ ﺵﺯﻮﻣﺁ ﻢﯿﻨﮐ ﯽﻣ ﻪﯿﺻﻮﺗ ًاﺪﯿﮐا"
+ # 30!
+ GAMESETUP_TUTORIAL_PROMPT_ABOUT_RULER:0 "ﻥاﻮﻨﻋ ﻪﺑ ﺎﻤﺷ ﺵﺯﻮﻣا ﻦﯾا ﺭﺩ\n$bookmark_rags_to_riches_petty_king_murchad$،\n.ﺪﯿﻨﮐ ﯽﻣ ﯼﺯﺎﺑ ﺪﻨﻟﺮﯾا ﺭﺩ ﯽﻤﮐﺎﺣ\nﯼﻮﺳ ﻪﺑ اﺭ ﺩﻮﺧ ﻥاﺪﻧﺎﺧ ﻭ ﻩﺩاﻮﻧﺎﺧ\nﯽﻫﺎﺷﺩﺎﭘ ﺐﺣﺎﺼﺗ ﻭ ﻥﺎﻨﻤﺷﺩ ﺖﺴﮑﺷ\n!ﺪﯿﻨﮐ ﺖﯾاﺪﻫ ﺪﻨﻟﺮﯾا"
+ # single line 
+ GAMESETUP_TUTORIAL_PROMPT_ASK:0 "؟ﺪﯾﺮﯿﮕﺑ ﺩﺎﯾ $bookmark_rags_to_riches_petty_king_murchad$ ﻥاﻮﻨﻋ ﻪﺑ اﺭ ﯼﺯﺎﺑ"
+
+ GAMESETUP_TUTORIAL_PROMPT_DISABLE:0 "اﺪﻌﺑ ﺪﯾﺎﺷ"
+ GAMESETUP_TUTORIAL_PROMPT_PLAY_TUTORIAL:0 "$GAMESETUP_PLAY_TUTORIAL$"
+ GAMESETUP_PLAY_TUTORIAL:0 "ﺵﺯﻮﻣﺁ ﻥﺩﺮﮐ ﯼﺯﺎﺑ"
+ GAMESETUP_GAME_INFO:0 "ﯼﺯﺎﺑ ﺕﺎﻋﻼﻃا"
+ 
+ GAMESETUP_TUTORIAL_PROMPT_PLAY_BUTTON_TOOLTIP:0 "#T !ﺪﯿﻨﮐ ﯼﺯﺎﺑ ۱۰۶۶ ﻝﺎﺳ ﺭﺩ $bookmark_rags_to_riches_petty_king_murchad$ ﻥاﻮﻨﻋ ﻪﺑ#!"
+
